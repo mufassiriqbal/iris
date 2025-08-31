@@ -1,95 +1,77 @@
-🌸 Decision Tree Classifier on Iris Dataset
-📌 Project Overview
+# 🌸 Decision Tree Classifier on Iris Synthetic Dataset
 
-This project demonstrates how to build and evaluate a Decision Tree Classifier using the classic Iris dataset (with synthetic variations).
-The Iris dataset is one of the most popular datasets in machine learning and is widely used for classification tasks.
+## 📌 Project Overview
+This project implements a **Decision Tree Classifier** to classify iris flowers into species (*Setosa, Versicolor, Virginica*).  
+The model is trained and tested on the **synthetic Iris dataset** (`iris_synthetic_data.csv`), which is an extended version of the original Iris dataset.  
 
-Our objective is to classify iris flowers into species (Setosa, Versicolor, Virginica) based on features:
+The task is a **multi-class classification** problem based on the following flower measurements:
+- Sepal length
+- Sepal width
+- Petal length
+- Petal width
 
-Sepal length
+---
 
-Sepal width
+## 📂 Files in This Repository
+- **`decision_tree_iris_classifier.ipynb`** → Jupyter Notebook containing all steps (data loading, preprocessing, model training, evaluation, and visualization).  
+- **`iris_synthetic_data.csv`** → CSV file containing the synthetic Iris dataset used in this project.  
+- **`README.md`** → Documentation file describing the project (this file).  
 
-Petal length
+---
 
-Petal width
+## 🛠️ Tech Stack
+- **Python 3.x**  
+- **Libraries used**:  
+  - `pandas` → dataset handling  
+  - `numpy` → numerical operations  
+  - `matplotlib` & `seaborn` → data visualization  
+  - `scikit-learn` → machine learning (Decision Tree, metrics, train/test split)  
 
-📂 Files in This Repository
+---
 
-decision_tree_iris_classifier.ipynb → Jupyter Notebook containing data loading, preprocessing, model training, and evaluation.
+## 🚀 Workflow
+1. **Load Dataset**  
+   - Import `iris_synthetic_data.csv` into a pandas DataFrame.  
+   - Explore dataset (shape, columns, target distribution).  
 
-iris_synthetic_data.csv → Modified version of the Iris dataset with additional synthetic samples.
+2. **Data Preprocessing**  
+   - Handle missing values (if any).  
+   - Split dataset into **train (80%)** and **test (20%)** sets.  
 
-README.md → Documentation for the project (this file).
+3. **Model Training**  
+   - Train a `DecisionTreeClassifier` from scikit-learn.  
+   - Experiment with hyperparameters (e.g., `criterion="gini"/"entropy"`, `max_depth`).  
 
-🛠️ Tech Stack
+4. **Model Evaluation**  
+   - Accuracy Score  
+   - Confusion Matrix  
+   - Classification Report  
 
-Python 3.x
+5. **Visualization**  
+   - Plot the Decision Tree structure using `plot_tree`.  
+   - Visualize feature importance.  
 
-Libraries:
+---
 
-pandas → data handling
+## 📊 Example Results
+- **Accuracy**: ~90–100% (depending on hyperparameters).  
+- **Decision Tree Visualization**: Shows how features are split at each node to classify species.  
 
-numpy → numerical operations
+---
 
-matplotlib, seaborn → visualization
+## 🎯 Learning Outcomes
+- Learned how Decision Trees classify data.  
+- Understood preprocessing, splitting data, and evaluating ML models.  
+- Visualized decision boundaries and feature importance.  
 
-scikit-learn → machine learning (Decision Tree, train/test split, metrics)
+---
 
-🚀 Workflow
+## 📌 Future Improvements
+- Compare with **Random Forest, Logistic Regression, or SVM** for better performance.  
+- Apply **cross-validation** for robust metrics.  
+- Tune hyperparameters using **GridSearchCV**.  
 
-Load the Dataset
+---
 
-Import data from iris_synthetic_data.csv.
 
-Explore features and target distribution.
 
-Preprocess the Data
-
-Handle missing values (if any).
-
-Split into train (80%) and test (20%) sets.
-
-Train the Decision Tree Model
-
-Use scikit-learn’s DecisionTreeClassifier.
-
-Experiment with hyperparameters (criterion, max_depth, etc.).
-
-Evaluate the Model
-
-Accuracy Score
-
-Confusion Matrix
-
-Classification Report
-
-Visualize Results
-
-Decision tree structure using plot_tree.
-
-Feature importance visualization.
-
-📊 Example Output
-
-Accuracy: ~95–100% (depends on synthetic dataset and depth of tree).
-
-Decision Tree Plot: Shows feature-based splits for classification.
-
-🎯 Learning Outcomes
-
-Understand how Decision Trees work for classification.
-
-Learn to preprocess datasets and split into train/test sets.
-
-Evaluate model performance using standard ML metrics.
-
-Visualize how decision rules are formed.
-
-📌 Future Improvements
-
-Compare Decision Tree with other models (Random Forest, Logistic Regression).
-
-Apply cross-validation for more robust performance metrics.
-
-Tune hyperparameters using GridSearchCV.
